@@ -1,0 +1,16 @@
+return function()
+  local modules = {
+    "ai",
+    "surround",
+    "statusline",
+    -- add more here
+  }
+
+  for _, name in ipairs(modules) do
+    local ok, opts = pcall(require, "plugins.configs.mini." .. name)
+    if ok then
+      require("mini." .. name).setup(opts)
+    end
+  end
+end
+

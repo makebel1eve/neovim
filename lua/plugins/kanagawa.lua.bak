@@ -1,0 +1,5 @@
+local cfg = require("config").get_config
+return {
+	"rebelot/kanagawa.nvim",
+	-- config = cfg("kanagawa")
+}
